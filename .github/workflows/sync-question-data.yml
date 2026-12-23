@@ -1,0 +1,14 @@
+name: Validate & Build Delta Question Chunks
+on:
+  push:
+    branches: [ main ]
+    paths: [ 'data/pyq/**' ]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node data-tools/validate_questions.js
+      - run: node data-tools/build_delta_chunk.js
