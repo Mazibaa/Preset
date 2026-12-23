@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "q_001",
+      "sourcePaperId": "GPSC_Lecturer_Panchkarma_2017",
+      "originalOrder": 1,
+      "board": "GPSC",
+      "year": "2017",
+      "exam": "GPSC",
+      "subject": "ભારતનો ઇતિહાસ",
+      "topic": "પ્રાચીન ભારત",
+      "subtopic": "સિંધુ સંસ્કૃતિ",
+      "sourceLabel": "GPSC - Lecturer-Panchkarma - 2017",
+      "questionText": "ભારતમાં સૌથી પ્રાચીન બંદર તરીકે કોની ગણના થાય છે?",
+      "options": [
+        { "id": "opt_1", "key": "A", "text": "લોથલ" },
+        { "id": "opt_2", "key": "B", "text": "સુરકોટડા" },
+        { "id": "opt_3", "key": "C", "text": "ધોળાવીરા" },
+        { "id": "opt_4", "key": "D", "text": "ખંભાત" }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "લોથલ પ્રાચીન સિંધુ ખીણ સંસ્કૃતિનું પ્રખ્યાત બંદર હતું."
+    },
+    {
+      "id": "q_002",
+      "sourcePaperId": "GPSC_Lecturer_Panchkarma_2017",
+      "originalOrder": 2,
+      "board": "GPSC",
+      "year": "2017",
+      "exam": "GPSC",
+      "subject": "ભારતનો ભૂગોળ",
+      "topic": "સરહદો",
+      "subtopic": "પાકિસ્તાન સાથે સરહદ",
+      "sourceLabel": "GPSC - Lecturer-Panchkarma - 2017",
+      "questionText": "ભારતના કેટલા રાજ્યોની સરહદ પાકિસ્તાન સાથે મળે છે?",
+      "options": [
+        { "id": "opt_1", "key": "A", "text": "3" },
+        { "id": "opt_2", "key": "B", "text": "4" },
+        { "id": "opt_3", "key": "C", "text": "5" },
+        { "id": "opt_4", "key": "D", "text": "6" }
+      ],
+      "correctOptionId": "opt_2",
+      "explanation": "ગુજરાત, રાજસ્થાન, પંજાબ અને જમ્મુ-કાશ્મીર (લદ્દાખ સહિત) એમ 4 રાજ્યો."
+    },
+    {
+      "id": "q_003",
+      "sourcePaperId": "GPSC_Class_3_2019",
+      "originalOrder": 1,
+      "board": "GPSC",
+      "year": "2019",
+      "exam": "GPSC",
+      "subject": "સામાન્ય જ્ઞાન",
+      "topic": "રમત ગમત",
+      "subtopic": "સ્વીમીંગ",
+      "sourceLabel": "GPSC - Class 3 - 2019",
+      "questionText": "ભારતમાં રાષ્ટ્રીય રમત તરીકે કઈ રમતને ગણવામાં આવે છે?",
+      "options": [
+        { "id": "opt_1", "key": "A", "text": "ક્રિકેટ" },
+        { "id": "opt_2", "key": "B", "text": "હોકી" },
+        { "id": "opt_3", "key": "C", "text": "કબડ્ડી" },
+        { "id": "opt_4", "key": "D", "text": "ફૂટબોલ" }
+      ],
+      "correctOptionId": "opt_2",
+      "explanation": "મેજર ધ્યાનચંદના સમયથી હોકી ભારતની પરંપરાગત રાષ્ટ્રીય રમત માનવામાં આવે છે."
+    },
+    {
+      "id": "q_004",
+      "sourcePaperId": "GPSSB_Talati_2021",
+      "originalOrder": 1,
+      "board": "GPSSB",
+      "year": "2021",
+      "exam": "GPSSB",
+      "subject": "ગુજરાતનો ઇતિહાસ",
+      "topic": "સ્વાતંત્ર્ય સંગ્રામ",
+      "subtopic": "મહાત્મા ગાંધી",
+      "sourceLabel": "GPSSB - Talati - 2021",
+      "questionText": "સાબરમતી આશ્રમની સ્થાપના ક્યારે થઈ હતી?",
+      "options": [
+        { "id": "opt_1", "key": "A", "text": "1915" },
+        { "id": "opt_2", "key": "B", "text": "1917" },
+        { "id": "opt_3", "key": "C", "text": "1918" },
+        { "id": "opt_4", "key": "D", "text": "1920" }
+      ],
+      "correctOptionId": "opt_2",
+      "explanation": "17 જૂન 1917ના રોજ અમદાવાદના કોચરબમાં સાબરમતી આશ્રમની સ્થાપના થઈ."
+    },
+    {
+      "id": "q_005",
+      "sourcePaperId": "GPSC_Class_3_2019",
+      "originalOrder": 2,
+      "board": "GPSC",
+      "year": "2019",
+      "exam": "GPSC",
+      "subject": "વિજ્ઞાન અને ટેકનોલોજી",
+      "topic": "ભૌતિક વિજ્ઞાન",
+      "subtopic": "પ્રકાશ",
+      "sourceLabel": "GPSC - Class 3 - 2019",
+      "questionText": "પ્રકાશની શૂન્યાવકાશમાં ઝડપ કેટલી હોય છે?",
+      "options": [
+        { "id": "opt_1", "key": "A", "text": "3 × 10⁸ m/s" },
+        { "id": "opt_2", "key": "B", "text": "3 × 10⁶ m/s" },
+        { "id": "opt_3", "key": "C", "text": "340 m/s" },
+        { "id": "opt_4", "key": "D", "text": "1.5 × 10⁸ m/s" }
+      ],
+      "correctOptionId": "opt_1",
+      "explanation": "શૂન્યાવકાશમાં પ્રકાશની ઝડપ આશરે 3 × 10⁸ મીટર/સેકન્ડ હોય છે."
+    },
+    {
+      "id": "q_006",
+      "sourcePaperId": "GPSSB_Talati_2021",
+      "originalOrder": 2,
+      "board": "GPSSB",
+      "year": "2021",
+      "exam": "GPSSB",
+      "subject": "ગણિત",
+      "topic": "અંકગણિત",
+      "subtopic": "ટકાવારી",
+      "sourceLabel": "GPSSB - Talati - 2021",
+      "questionText": "એક સંખ્યાના 20% એ 50 છે, તો તે સંખ્યા કઈ છે?",
+      "options": [
+        { "id": "opt_1", "key": "A", "text": "200" },
+        { "id": "opt_2", "key": "B", "text": "250" },
+        { "id": "opt_3", "key": "C", "text": "300" },
+        { "id": "opt_4", "key": "D", "text": "150" }
+      ],
+      "correctOptionId": "opt_2",
+      "explanation": "x × 20/100 = 50 => x = 50 × 5 = 250."
+    }
+  ]
+}
