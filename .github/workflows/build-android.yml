@@ -1,24 +1,48 @@
 name: Build Android APK + AAB
+
 on:
   workflow_dispatch:
   push:
     tags: [ 'v*' ]
+
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 20 }
-      - uses: actions/setup-java@v4
-        with: { distribution: 'temurin', java-version: '17' }
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Install dependencies and sync Capacitor
+        run: |
+          npm install
+          npx cap sync android
+
       - name: Build base offline pack from /data/pyq
         run: node data-tools/build_base_pack.js
-      - name: Capacitor Sync & Build
+
+      - name: Build APK & AAB with Gradle
         run: |
-          cd android
-          chmod +x ./gradlew
-          ./gradlew assembleRelease bundleRelease
+          gradle -p android assembleRelease
+          gradle -p android bundleRelease
+
       - name: Upload APK & AAB Artifacts
         uses: actions/upload-artifact@v4
         with:
