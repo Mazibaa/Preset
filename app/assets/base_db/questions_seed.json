@@ -1,0 +1,967 @@
+{
+ "version": 1,
+ "questions": [
+  {
+   "id": "q_001",
+   "sourcePaperId": "GPSC_Lecturer_Panchkarma_2017",
+   "originalOrder": 1,
+   "board": "GPSC",
+   "year": "2017",
+   "exam": "GPSC",
+   "subject": "ભારતનો ઇતિહાસ",
+   "topic": "પ્રાચીન ભારત",
+   "subtopic": "સિંધુ સંસ્કૃતિ",
+   "sourceLabel": "GPSC - Lecturer-Panchkarma - 2017",
+   "questionText": "ભારતમાં સૌથી પ્રાચીન બંદર તરીકે કોની ગણના થાય છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "લોથલ"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "સુરકોટડા"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "ધોળાવીરા"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "ખંભાત"
+    }
+   ],
+   "correctOptionId": "opt_1",
+   "explanation": "લોથલ પ્રાચીન સિંધુ ખીણ સંસ્કૃતિનું પ્રખ્યાત બંદર હતું."
+  },
+  {
+   "id": "q_002",
+   "sourcePaperId": "GPSC_Lecturer_Panchkarma_2017",
+   "originalOrder": 2,
+   "board": "GPSC",
+   "year": "2017",
+   "exam": "GPSC",
+   "subject": "ભારતનો ભૂગોળ",
+   "topic": "સરહદો",
+   "subtopic": "પાકિસ્તાન સાથે સરહદ",
+   "sourceLabel": "GPSC - Lecturer-Panchkarma - 2017",
+   "questionText": "ભારતના કેટલા રાજ્યોની સરહદ પાકિસ્તાન સાથે મળે છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "correctOptionId": "opt_2",
+   "explanation": "ગુજરાત, રાજસ્થાન, પંજાબ અને જમ્મુ-કાશ્મીર (લદ્દાખ સહિત) એમ 4 રાજ્યો."
+  },
+  {
+   "id": "q_003",
+   "sourcePaperId": "GPSC_Class_3_2019",
+   "originalOrder": 1,
+   "board": "GPSC",
+   "year": "2019",
+   "exam": "GPSC",
+   "subject": "સામાન્ય જ્ઞાન",
+   "topic": "રમત ગમત",
+   "subtopic": "સ્વીમીંગ",
+   "sourceLabel": "GPSC - Class 3 - 2019",
+   "questionText": "ભારતમાં રાષ્ટ્રીય રમત તરીકે કઈ રમતને ગણવામાં આવે છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "ક્રિકેટ"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "હોકી"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "કબડ્ડી"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "ફૂટબોલ"
+    }
+   ],
+   "correctOptionId": "opt_2",
+   "explanation": "મેજર ધ્યાનચંદના સમયથી હોકી ભારતની પરંપરાગત રાષ્ટ્રીય રમત માનવામાં આવે છે."
+  },
+  {
+   "id": "q_004",
+   "sourcePaperId": "GPSSB_Talati_2021",
+   "originalOrder": 1,
+   "board": "GPSSB",
+   "year": "2021",
+   "exam": "GPSSB",
+   "subject": "ગુજરાતનો ઇતિહાસ",
+   "topic": "સ્વાતંત્ર્ય સંગ્રામ",
+   "subtopic": "મહાત્મા ગાંધી",
+   "sourceLabel": "GPSSB - Talati - 2021",
+   "questionText": "સાબરમતી આશ્રમની સ્થાપના ક્યારે થઈ હતી?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "1915"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "1917"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "1918"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "1920"
+    }
+   ],
+   "correctOptionId": "opt_2",
+   "explanation": "17 જૂન 1917ના રોજ અમદાવાદના કોચરબમાં સાબરમતી આશ્રમની સ્થાપના થઈ."
+  },
+  {
+   "id": "q_005",
+   "sourcePaperId": "GPSC_Class_3_2019",
+   "originalOrder": 2,
+   "board": "GPSC",
+   "year": "2019",
+   "exam": "GPSC",
+   "subject": "વિજ્ઞાન અને ટેકનોલોજી",
+   "topic": "ભૌતિક વિજ્ઞાન",
+   "subtopic": "પ્રકાશ",
+   "sourceLabel": "GPSC - Class 3 - 2019",
+   "questionText": "પ્રકાશની શૂન્યાવકાશમાં ઝડપ કેટલી હોય છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "3 × 10⁸ m/s"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "3 × 10⁶ m/s"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "340 m/s"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "1.5 × 10⁸ m/s"
+    }
+   ],
+   "correctOptionId": "opt_1",
+   "explanation": "શૂન્યાવકાશમાં પ્રકાશની ઝડપ આશરે 3 × 10⁸ મીટર/સેકન્ડ હોય છે."
+  },
+  {
+   "id": "q_006",
+   "sourcePaperId": "GPSSB_Talati_2021",
+   "originalOrder": 2,
+   "board": "GPSSB",
+   "year": "2021",
+   "exam": "GPSSB",
+   "subject": "ગણિત",
+   "topic": "અંકગણિત",
+   "subtopic": "ટકાવારી",
+   "sourceLabel": "GPSSB - Talati - 2021",
+   "questionText": "એક સંખ્યાના 20% એ 50 છે, તો તે સંખ્યા કઈ છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "200"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "250"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "300"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "150"
+    }
+   ],
+   "correctOptionId": "opt_2",
+   "explanation": "x × 20/100 = 50 => x = 50 × 5 = 250."
+  },
+  {
+   "id": "gk_1",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 1,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ઇતિહાસ",
+   "topic": "ઇતિહાસ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "દાંડીકૂચ કયા વર્ષે થઈ?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "1930"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "1920"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "1942"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "1919"
+    }
+   ],
+   "correctOptionId": "opt_1",
+   "explanation": "સાચો જવાબ: 1930"
+  },
+  {
+   "id": "gk_2",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 2,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ઇતિહાસ",
+   "topic": "ઇતિહાસ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "અમદાવાદની સ્થાપના કોણે કરી?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "મહમૂદ બેગડો"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "અહમદશાહ"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "કુતુબુદ્દીન ઐબક"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "સિદ્ધરાજ જયસિંહ"
+    }
+   ],
+   "correctOptionId": "opt_2",
+   "explanation": "સાચો જવાબ: અહમદશાહ"
+  },
+  {
+   "id": "gk_3",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 3,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ઇતિહાસ",
+   "topic": "ઇતિહાસ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "ગુજરાત રાજ્યની સ્થાપના ક્યારે થઈ?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "15 ઑગસ્ટ 1947"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "26 જાન્યુઆરી 1950"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "1 મે 1960"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "1 નવેમ્બર 1956"
+    }
+   ],
+   "correctOptionId": "opt_3",
+   "explanation": "સાચો જવાબ: 1 મે 1960"
+  },
+  {
+   "id": "gk_4",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 4,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ઇતિહાસ",
+   "topic": "ઇતિહાસ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "ગુજરાતમાં અશોકનો શિલાલેખ ક્યાં છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "પાટણ"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "વડનગર"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "દ્વારકા"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "જૂનાગઢ"
+    }
+   ],
+   "correctOptionId": "opt_4",
+   "explanation": "સાચો જવાબ: જૂનાગઢ"
+  },
+  {
+   "id": "gk_5",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 5,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ઇતિહાસ",
+   "topic": "ઇતિહાસ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "1857ના વિપ્લવ સમયે ગવર્નર જનરલ કોણ હતા?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "લૉર્ડ કેનિંગ"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "લૉર્ડ ડેલહાઉસી"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "લૉર્ડ કર્ઝન"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "લૉર્ડ રિપન"
+    }
+   ],
+   "correctOptionId": "opt_1",
+   "explanation": "સાચો જવાબ: લૉર્ડ કેનિંગ"
+  },
+  {
+   "id": "gk_6",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 6,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ભૂગોળ",
+   "topic": "ભૂગોળ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "ગુજરાતનું સૌથી ઊંચું શિખર કયું છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "સાપુતારા"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "ગોરખનાથ (ગિરનાર)"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "પાવાગઢ"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "ચોટીલા"
+    }
+   ],
+   "correctOptionId": "opt_2",
+   "explanation": "સાચો જવાબ: ગોરખનાથ (ગિરનાર)"
+  },
+  {
+   "id": "gk_7",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 7,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ભૂગોળ",
+   "topic": "ભૂગોળ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "સરદાર સરોવર બંધ કઈ નદી પર છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "તાપી"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "સાબરમતી"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "નર્મદા"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "મહી"
+    }
+   ],
+   "correctOptionId": "opt_3",
+   "explanation": "સાચો જવાબ: નર્મદા"
+  },
+  {
+   "id": "gk_8",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 8,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ભૂગોળ",
+   "topic": "ભૂગોળ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "વિસ્તારમાં ગુજરાતનો સૌથી મોટો જિલ્લો કયો?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "અમદાવાદ"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "બનાસકાંઠા"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "સુરેન્દ્રનગર"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "કચ્છ"
+    }
+   ],
+   "correctOptionId": "opt_4",
+   "explanation": "સાચો જવાબ: કચ્છ"
+  },
+  {
+   "id": "gk_9",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 9,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ભૂગોળ",
+   "topic": "ભૂગોળ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "એશિયાઈ સિંહ માટે કયું અભયારણ્ય જાણીતું છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "ગીર"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "વેળાવદર"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "નળ સરોવર"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "બરડા"
+    }
+   ],
+   "correctOptionId": "opt_1",
+   "explanation": "સાચો જવાબ: ગીર"
+  },
+  {
+   "id": "gk_10",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 10,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "બંધારણ",
+   "topic": "બંધારણ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "ભારતનું બંધારણ ક્યારે અમલમાં આવ્યું?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "15 ઑગસ્ટ 1947"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "26 જાન્યુઆરી 1950"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "26 નવેમ્બર 1949"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "2 ઑક્ટોબર 1950"
+    }
+   ],
+   "correctOptionId": "opt_2",
+   "explanation": "સાચો જવાબ: 26 જાન્યુઆરી 1950"
+  },
+  {
+   "id": "gk_11",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 11,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "બંધારણ",
+   "topic": "બંધારણ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "બંધારણની મુસદ્દા સમિતિના અધ્યક્ષ કોણ હતા?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "ડૉ. રાજેન્દ્ર પ્રસાદ"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "જવાહરલાલ નેહરુ"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "ડૉ. બી. આર. આંબેડકર"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "સરદાર પટેલ"
+    }
+   ],
+   "correctOptionId": "opt_3",
+   "explanation": "સાચો જવાબ: ડૉ. બી. આર. આંબેડકર"
+  },
+  {
+   "id": "gk_12",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 12,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "બંધારણ",
+   "topic": "બંધારણ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "પંચાયતી રાજને બંધારણીય દરજ્જો કયા સુધારાથી મળ્યો?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "42મો"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "44મો"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "86મો"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "73મો"
+    }
+   ],
+   "correctOptionId": "opt_4",
+   "explanation": "સાચો જવાબ: 73મો"
+  },
+  {
+   "id": "gk_13",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 13,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "બંધારણ",
+   "topic": "બંધારણ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "રાજ્યસભાના સભાપતિ કોણ હોય છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "ઉપરાષ્ટ્રપતિ"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "રાષ્ટ્રપતિ"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "વડાપ્રધાન"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "લોકસભા અધ્યક્ષ"
+    }
+   ],
+   "correctOptionId": "opt_1",
+   "explanation": "સાચો જવાબ: ઉપરાષ્ટ્રપતિ"
+  },
+  {
+   "id": "gk_14",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 14,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "વિજ્ઞાન",
+   "topic": "વિજ્ઞાન",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "માનવ શરીરની સૌથી મોટી ગ્રંથિ કઈ?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "સ્વાદુપિંડ"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "યકૃત"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "થાઇરોઇડ"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "પિટ્યુટરી"
+    }
+   ],
+   "correctOptionId": "opt_2",
+   "explanation": "સાચો જવાબ: યકૃત"
+  },
+  {
+   "id": "gk_15",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 15,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "વિજ્ઞાન",
+   "topic": "વિજ્ઞાન",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "પાણીનું રાસાયણિક સૂત્ર કયું?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "CO2"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "O2"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "H2O"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "NaCl"
+    }
+   ],
+   "correctOptionId": "opt_3",
+   "explanation": "સાચો જવાબ: H2O"
+  },
+  {
+   "id": "gk_16",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 16,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "વિજ્ઞાન",
+   "topic": "વિજ્ઞાન",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "સૂર્યપ્રકાશથી શરીરમાં કયું વિટામિન બને છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "વિટામિન A"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "વિટામિન C"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "વિટામિન K"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "વિટામિન D"
+    }
+   ],
+   "correctOptionId": "opt_4",
+   "explanation": "સાચો જવાબ: વિટામિન D"
+  },
+  {
+   "id": "gk_17",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 17,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ગુજરાતી સાહિત્ય",
+   "topic": "ગુજરાતી સાહિત્ય",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "'સરસ્વતીચંદ્ર' નવલકથાના લેખક કોણ?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "ગોવર્ધનરામ ત્રિપાઠી"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "કનૈયાલાલ મુનશી"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "પન્નાલાલ પટેલ"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "ઝવેરચંદ મેઘાણી"
+    }
+   ],
+   "correctOptionId": "opt_1",
+   "explanation": "સાચો જવાબ: ગોવર્ધનરામ ત્રિપાઠી"
+  },
+  {
+   "id": "gk_18",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 18,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ગુજરાતી સાહિત્ય",
+   "topic": "ગુજરાતી સાહિત્ય",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "'રાષ્ટ્રીય શાયર' તરીકે કોણ ઓળખાય છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "ઉમાશંકર જોશી"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "ઝવેરચંદ મેઘાણી"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "નર્મદ"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "કલાપી"
+    }
+   ],
+   "correctOptionId": "opt_2",
+   "explanation": "સાચો જવાબ: ઝવેરચંદ મેઘાણી"
+  },
+  {
+   "id": "gk_19",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 19,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ગુજરાતી સાહિત્ય",
+   "topic": "ગુજરાતી સાહિત્ય",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "જ્ઞાનપીઠ પુરસ્કાર મેળવનાર પ્રથમ ગુજરાતી કોણ?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "પન્નાલાલ પટેલ"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "રાજેન્દ્ર શાહ"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "ઉમાશંકર જોશી"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "રઘુવીર ચૌધરી"
+    }
+   ],
+   "correctOptionId": "opt_3",
+   "explanation": "સાચો જવાબ: ઉમાશંકર જોશી"
+  },
+  {
+   "id": "gk_20",
+   "sourcePaperId": "gk_practice",
+   "originalOrder": 20,
+   "board": "પ્રેક્ટિસ",
+   "year": "2026",
+   "exam": "સામાન્ય જ્ઞાન",
+   "subject": "ભૂગોળ",
+   "topic": "ભૂગોળ",
+   "subtopic": "સામાન્ય",
+   "sourceLabel": "પ્રેક્ટિસ - સામાન્ય જ્ઞાન",
+   "questionText": "ભારતની સૌથી લાંબી નદી કઈ ગણાય છે?",
+   "options": [
+    {
+     "id": "opt_1",
+     "key": "A",
+     "text": "ગોદાવરી"
+    },
+    {
+     "id": "opt_2",
+     "key": "B",
+     "text": "નર્મદા"
+    },
+    {
+     "id": "opt_3",
+     "key": "C",
+     "text": "કૃષ્ણા"
+    },
+    {
+     "id": "opt_4",
+     "key": "D",
+     "text": "ગંગા"
+    }
+   ],
+   "correctOptionId": "opt_4",
+   "explanation": "સાચો જવાબ: ગંગા"
+  }
+ ]
+}
