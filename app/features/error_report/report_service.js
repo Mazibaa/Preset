@@ -43,3 +43,6 @@ export async function flushReportQueue() {
   }
   return sent;
 }
+
+window.addEventListener('online', flushReportQueue);
+flushReportQueue();
