@@ -26,7 +26,29 @@ const CORE_ASSETS = [
   './features/error_report/report_modal.js',
   './features/error_report/report_service.js',
   './assets/base_db/questions_seed.json',
-  './assets/icons/icon.svg'
+  './assets/icons/icon.svg',
+  './features/mock_test/mock_setup_screen.js',
+'./features/mock_test/shuffle_engine.js',
+'./features/mock_test/test_player_screen.js',
+'./features/mock_test/test_result_screen.js',
+'./features/mock_test/mock_generator.js',
+'./features/printable_test/printable_setup_screen.js',
+'./features/printable_test/pdf_generator.js',
+'./features/live_test/live_config.json',
+'./features/live_test/live_banner.js',
+'./features/live_test/live_lobby_screen.js',
+'./features/live_test/live_lock_manager.js',
+'./features/live_test/live_player_screen.js',
+'./features/live_test/live_result_rank.js',
+'./features/progress/progress_screen.js',
+'./features/progress/progress_analyzer.js',
+'./features/progress/attempt_review_screen.js',
+'./features/subscription/paywall_screen.js',
+'./features/subscription/billing_service.js',
+'./features/subscription/entitlement_manager.js',
+'./features/subscription/premium_gate.js',
+'./features/ads/ad_policy_engine.js',
+'./features/ads/ad_manager.js'
 ];
 
 self.addEventListener('install', (event) => {
