@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="gu" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#1E3A5F" />
+  <meta name="description" content="GPSC / Panchayat / Competitive Exam PYQ & Mock Test App" />
+  <title>PYQ Exam App - ગુજરાત સ્પર્ધાત્મક પરીક્ષા</title>
+
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/icon.svg" />
+
+  <!-- Gujarati Font (Noto Sans Gujarati) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./styles/theme.css" />
+  <link rel="stylesheet" href="./styles/global.css" />
+  <link rel="stylesheet" href="./styles/components.css" />
+</head>
+<body>
+
+  <!-- Offline Top Banner -->
+  <div id="offline-banner" class="offline-banner hidden" role="status">
+    <span>⚠️ તમે ઓફલાઈન છો – ડાઉનલોડ કરેલા પ્રશ્નો ચાલુ રહેશે</span>
+  </div>
+
+  <!-- Top App Bar -->
+  <header class="app-header" id="app-header">
+    <div class="header-left">
+      <button id="menu-btn" class="icon-btn" aria-label="Menu" title="Menu">☰</button>
+      <div class="brand">
+        <span class="brand-sub">OKALP</span>
+        <span class="brand-main">PYQs</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <button id="theme-toggle-btn" class="icon-btn" aria-label="Theme બદલો" title="Theme બદલો">🌙</button>
+    </div>
+  </header>
+
+  <!-- Main Screen Container -->
+  <main id="app-view" class="app-main" role="main"></main>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav" id="bottom-nav" aria-label="Main Navigation">
+    <button class="nav-item active" data-route="#/pyq">
+      <span class="nav-icon">📚</span>
+      <span class="nav-label">પ્રશ્નો</span>
+    </button>
+    <button class="nav-item" data-route="#/bookmarks">
+      <span class="nav-icon">★</span>
+      <span class="nav-label">બુકમાર્ક</span>
+    </button>
+    <button class="nav-item" data-route="#/progress">
+      <span class="nav-icon">📊</span>
+      <span class="nav-label">પ્રોગ્રેસ</span>
+    </button>
+    <button class="nav-item" data-route="#/profile">
+      <span class="nav-icon">👤</span>
+      <span class="nav-label">પ્રોફાઇલ</span>
+    </button>
+  </nav>
+
+  <!-- Global Modal & Toast Containers -->
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+
+  <!-- Entry Script -->
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
