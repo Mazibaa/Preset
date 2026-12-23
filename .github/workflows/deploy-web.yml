@@ -1,0 +1,12 @@
+name: Deploy Web PWA (Cloudflare Pages / GitHub Pages)
+on:
+  push:
+    branches: [ main ]
+    paths: [ 'app/**' ]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy app/ folder
+        run: echo "Connect Cloudflare Pages to repo with build output directory: app"
