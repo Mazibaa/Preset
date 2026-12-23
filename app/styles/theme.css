@@ -1,0 +1,71 @@
+:root,
+[data-theme="light"] {
+  /* Paper-like Soft Light Theme (આંખોને આરામ આપતો ઓફ-વ્હાઇટ ટોન) */
+  --bg-body: #F2EFE9;
+  --bg-surface: #FAF8F3;
+  --bg-card: #FCFBF8;
+  --bg-card-header: #233B5D;
+  --bg-card-header-text: #F8FAFC;
+  --bg-muted: #E8E3D9;
+  --bg-input: #FFFFFF;
+  --bg-hover: #EFECE4;
+
+  --text-primary: #1E293B;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --text-inverse: #FFFFFF;
+
+  --border-color: #D9D3C7;
+  --border-strong: #C4BCAE;
+
+  --primary: #2563EB;
+  --primary-hover: #1D4ED8;
+  --primary-soft: #DBEAFE;
+
+  --amber: #D97706;
+  --amber-soft: #FEF3C7;
+  --danger: #DC2626;
+  --danger-soft: #FEE2E2;
+  --success: #16A34A;
+  --success-soft: #DCFCE7;
+
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.10);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+}
+
+[data-theme="dark"] {
+  --bg-body: #0B1120;
+  --bg-surface: #111827;
+  --bg-card: #182234;
+  --bg-card-header: #1E2D47;
+  --bg-card-header-text: #F1F5F9;
+  --bg-muted: #1F2937;
+  --bg-input: #0F172A;
+  --bg-hover: #243045;
+
+  --text-primary: #E2E8F0;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  --border-color: #2B394F;
+  --border-strong: #3B4D68;
+
+  --primary: #3B82F6;
+  --primary-hover: #60A5FA;
+  --primary-soft: rgba(59, 130, 246, 0.16);
+
+  --amber: #F59E0B;
+  --amber-soft: rgba(245, 158, 11, 0.16);
+  --danger: #F87171;
+  --danger-soft: rgba(248, 113, 113, 0.16);
+  --success: #4ADE80;
+  --success-soft: rgba(74, 222, 128, 0.16);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.45);
+}
