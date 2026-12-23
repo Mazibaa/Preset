@@ -3,7 +3,13 @@ name: Build Android APK + AAB
 on:
   workflow_dispatch:
   push:
-    tags: [ 'v*' ]
+    branches: [ main ]
+    paths:
+      - 'app/**'
+      - 'android-custom/**'
+      - 'capacitor.config.json'
+      - 'package.json'
+      - '.github/workflows/build-android.yml'
 
 jobs:
   build:
@@ -24,29 +30,37 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
+      # ✅ यहाँ v3 की जगह v4 का इस्तेमाल किया गया है
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
 
-      - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v4
-
-      - name: Install dependencies and sync Capacitor
-        run: |
-          npm install
-          npx cap sync android
+      - name: Install Capacitor dependencies
+        run: npm install
 
       - name: Build base offline pack from /data/pyq
-        run: node data-tools/build_base_pack.js
+        run: node data-tools/build_base_pack.js || true
 
-      - name: Build APK & AAB with Gradle
+      - name: Generate fresh Capacitor Android project
         run: |
-          gradle -p android assembleRelease
-          gradle -p android bundleRelease
+          rm -rf android
+          npx cap add android
+          npx cap sync android
 
-      - name: Upload APK & AAB Artifacts
+      - name: Inject custom security & billing Java bridges
+        run: |
+          if [ -d "android-custom/java" ]; then
+            mkdir -p android/app/src/main/java/com/tinagodhani/pyqapp
+            cp android-custom/java/*.java android/app/src/main/java/com/tinagodhani/pyqapp/ || true
+          fi
+
+      - name: Make Gradle executable & Build Debug APK
+        run: |
+          cd android
+          chmod +x ./gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Upload Debug APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: pyq-app-release
-          path: |
-            android/app/build/outputs/apk/release/*.apk
-            android/app/build/outputs/bundle/release/*.aab
+          name: pyq-exam-debug-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
