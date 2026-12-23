@@ -373,3 +373,52 @@
   padding: 40px 16px;
   color: var(--text-muted);
 }
+
+/* Stepper & Player styles */
+.stepper-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 6px 14px;
+}
+.stepper-btn {
+  background: transparent;
+  border: none;
+  color: var(--amber);
+  font-size: 1.3rem;
+  font-weight: 700;
+  cursor: pointer;
+  width: 28px;
+}
+.stepper-val {
+  font-size: 1rem;
+  font-weight: 700;
+  min-width: 44px;
+  text-align: center;
+}
+
+.player-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-card-header);
+  color: var(--bg-card-header-text);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 10px;
+}
+.timer-pill {
+  background: var(--amber);
+  color: #111;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.88rem;
+}
+.q-option.selected-opt {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
